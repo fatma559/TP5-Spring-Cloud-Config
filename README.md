@@ -43,3 +43,17 @@ Après le commit dans le dépôt de configuration et `POST /actuator/refresh` (`
 **3. Architecture complète dans l'annuaire Eureka**
 ![eureka](captures/eureka.png)
 
+
+**Sortie de git log --oneline (calculatrice-config-repo)**
+
+```
+c2d7ff3 Nettoyage : le depot de configuration ne contient que les .properties
+eb40ad5 Limite de calcul-service relevee a 2000
+e7f4f15 Add files via upload
+ef52f0f Update README.md
+e147690 Update README.md
+db6b29f Add files via upload
+51362dc Create file
+5ef656c Create README.md
+9fe13b5 Configuration initiale de la calculatrice
+```
