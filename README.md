@@ -1,7 +1,6 @@
 # TP5 Spring Cloud : configuration centralisée de la Calculatrice
 
-Matière : Architecture MicroServices, MPSRCC1, FSS
-Fatma Cherif
+Matière : Architecture MicroServices, MPSRCC1, FSS, Fatma Cherif
 
 ## Description
 Ce TP ajoute à l'architecture du TP4 un serveur de configuration **config-service** (Spring Cloud Config)
