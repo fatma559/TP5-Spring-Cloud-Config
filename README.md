@@ -43,15 +43,3 @@ Après le commit dans le dépôt de configuration et `POST /actuator/refresh` (`
 **3. Architecture complète dans l'annuaire Eureka**
 ![eureka](captures/eureka.png)
 
-**la sortie de git log --oneline**
-8035160 (HEAD -> main, origin/main, origin/HEAD) Delete captures/03-profils-dev-prod.png
-22f9889 Add files via upload
-80b1750 Delete 03-eureka.png
-6f70d42 Delete eureka.png
-e19d25a Delete TP5 (2).zip
-f9c4bdb Update README.md
-4dd1f9f Update README.md
-e8b5673 Add files via upload
-3972acb Add files via upload
-578c0a4 Add files via upload
-:
