@@ -40,6 +40,6 @@ Avant la modification dans Git (`calcul.max-operande=1000`) :
 Après le commit dans le dépôt de configuration et `POST /actuator/refresh` (`calcul.max-operande=2000`), sans redémarrer calcul-service :
 ![apres](captures/02b-apres-refresh.png)
 
-**3. Même service, profils dev et prod, via la passerelle**
-![profils](captures/03-profils-dev-prod.png)
+**3. Architecture complète dans l'annuaire Eureka (calcul-service en 2 instances)**
+![eureka](captures/03-eureka.png)
 
